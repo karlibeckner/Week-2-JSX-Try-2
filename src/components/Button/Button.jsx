@@ -2,7 +2,7 @@
 // This component can be used anywhere in the app by importing it.
 // It accepts two props:
 //   - label: the text displayed on the button (e.g. "Download", "Get Pro")
-//   - variant: controls the style — "secondary" (default, light) or "primary" (dark)
+//   - variant: controls the style — "secondary" (default), "primary", or "tertiary"
 
 import './Button.css';    // Each component imports its own styles
 
