@@ -17,7 +17,7 @@ function Pricing() {
         includesText: 'Includes:',
         features: ['No credit card required', 'Limited Agent requests', 'Limited Tab completions'],
         buttonText: 'Download',
-        buttonVariant: 'secondary',
+        buttonVariant: 'tertiary',
     };
     const proPlan = {
         title: 'Pro',
@@ -33,6 +33,20 @@ function Pricing() {
         buttonText: 'Get Pro',
         buttonVariant: 'primary',
     };
+    const enterprisePlan = {
+        title: 'Enterprise',
+        priceAmount: 'Custom',
+        pricePeriod: null,
+        includesText: 'Everything in Pro, plus:',
+        features: [
+            'Security and compliance controls',
+            'Advanced team management',
+            'Dedicated support',
+            'Custom onboarding',
+        ],
+        buttonText: 'Contact Sales',
+        buttonVariant: 'secondary',
+    };
 
     return (
         // <> is a React Fragment — groups elements without adding extra HTML divs
@@ -40,9 +54,10 @@ function Pricing() {
             <p className="page-label"><strong>React App</strong> — running with Vite</p>
             <div className="cards-container">
                 {/* The spread operator {...hobbyPlan} passes all object properties as individual props */}
-                {/* This is the same as: title="Hobby" price="Free" includesText="Includes:" etc. */}
+                {/* This is the same as: title="Hobby" priceAmount="Free" pricePeriod={null} includesText="Includes:" etc. */}
                 <PricingCard {...hobbyPlan} />
                 <PricingCard {...proPlan} />
+                <PricingCard {...enterprisePlan} />
             </div>
         </>
     );
